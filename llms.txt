@@ -1,0 +1,40 @@
+# Geotechnik — Ludwigshafen
+
+> Geotechnical engineering services in Ludwigshafen, Deutschland.
+
+## Services
+- [Anker](https://ludwigshafen.geotechnik.vip/anker/)
+- [Aushub](https://ludwigshafen.geotechnik.vip/aushub/)
+- [Aushub Monitoring](https://ludwigshafen.geotechnik.vip/aushub-monitoring/)
+- [Bodenplatten](https://ludwigshafen.geotechnik.vip/bodenplatten/)
+- [Bodenverbesserung](https://ludwigshafen.geotechnik.vip/bodenverbesserung/)
+- [Boschungsstabilitat](https://ludwigshafen.geotechnik.vip/boschungsstabilitat/)
+- [Erdbebenisolierung](https://ludwigshafen.geotechnik.vip/erdbebenisolierung/)
+- [Flexibler Belag](https://ludwigshafen.geotechnik.vip/flexibler-belag/)
+- [Fundamente](https://ludwigshafen.geotechnik.vip/fundamente/)
+- [Geophysik](https://ludwigshafen.geotechnik.vip/geophysik/)
+- [Grundungen](https://ludwigshafen.geotechnik.vip/grundungen/)
+- [Hange](https://ludwigshafen.geotechnik.vip/hange/)
+- [In Situ Durchlassigkeit](https://ludwigshafen.geotechnik.vip/in-situ-durchlassigkeit/)
+- [Korngrossenanalyse](https://ludwigshafen.geotechnik.vip/korngrossenanalyse/)
+- [Labor](https://ludwigshafen.geotechnik.vip/labor/)
+- [Labor In Situ](https://ludwigshafen.geotechnik.vip/labor-in-situ/)
+- [Masw](https://ludwigshafen.geotechnik.vip/masw/)
+- [Ruttelverdichtung](https://ludwigshafen.geotechnik.vip/ruttelverdichtung/)
+- [Sandkegel Dichte](https://ludwigshafen.geotechnik.vip/sandkegel-dichte/)
+- [Schottersaulen](https://ludwigshafen.geotechnik.vip/schottersaulen/)
+- [Schurfgruben](https://ludwigshafen.geotechnik.vip/schurfgruben/)
+- [Seismik](https://ludwigshafen.geotechnik.vip/seismik/)
+- [Seismische Refraktion](https://ludwigshafen.geotechnik.vip/seismische-refraktion/)
+- [Starrer Belag](https://ludwigshafen.geotechnik.vip/starrer-belag/)
+- [Strassenbau](https://ludwigshafen.geotechnik.vip/strassenbau/)
+- [Triaxialversuch](https://ludwigshafen.geotechnik.vip/triaxialversuch/)
+- [Untersuchung](https://ludwigshafen.geotechnik.vip/untersuchung/)
+- [Verflussigung](https://ludwigshafen.geotechnik.vip/verflussigung/)
+
+## Contact
+- Website: https://ludwigshafen.geotechnik.vip/
+
+## About
+This site provides geotechnical engineering services in Ludwigshafen, Deutschland.
+Compliant with local and international standards (ASTM, ISO, country-specific norms).
